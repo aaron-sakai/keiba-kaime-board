@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+board.db
+*.db
+.env
+.DS_Store
